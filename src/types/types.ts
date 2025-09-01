@@ -6,8 +6,12 @@ export type YearRow = {
   population: number;
 };
 
-export type CountryBlock = {
-  iso: string;
+export type CountryRow = {
   iso_code: string;
   data: YearRow[];
+};
+
+export type Country = {
+  iso: string;
+  data: CountryRow;
 };
